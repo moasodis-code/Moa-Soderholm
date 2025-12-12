@@ -1,0 +1,51 @@
+/*Global style*/
+body {
+	font-family:Arial, sans-serif;
+	background-color: lightskyblue;
+	color: #333333;
+	margin: 0;
+}
+
+	
+/*
+/* Headings with a second font */
+h1, h2 {
+	font-family: Georgia, serif;
+	color: #003366;
+}
+/*Navigation menu */
+nav {
+	color: white;
+	margin-right: 15px;
+	text-decoration: none;
+}
+/*Hover effect (Above & Beyond #1) */
+nav a:hover {
+	text-decoration: underline;
+	transform: scale(1.05);
+}
+/* Content sections */
+.Section, .Business {
+	padding: 15px;
+}
+/* Footer */
+footer {
+	background-color: #dddddd;
+	text-align: center;
+	padding: 10px;
+	margin-top: 20px;
+}
+/* Tabel styling */
+table {
+	border-collapse: collapse;
+	width: 100%;
+	margin-bottom: 20px;
+}
+th, td {
+	border: 1px solid #cccccc;
+	padding: 8px;
+}
+th {
+	background-color: #eeeeee;
+	font-weight: bold;
+}
